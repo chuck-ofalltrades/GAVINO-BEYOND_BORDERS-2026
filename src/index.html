@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beyond Borders | Travel the World</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="output.css">
+</head>
+<body>
+
+    <!-- header -->
+    <header class="bg-white py-4 md:py-6 w-full z-50 relative shadow-sm">
+      <div class="page-container flex justify-between items-center">
+        
+        <a href="#" class="flex items-center">
+          <img src="/BEYOND BORDERS IMG/logo.png" alt="Beyond Borders" class="h-10 md:h-12" />
+        </a>
+
+        <nav id="nav-menu" class="hidden md:block">
+          <ul class="flex flex-col md:flex-row gap-6 md:gap-12">
+            <li><a href="#" class="nav-link">Destination</a></li>
+            <li><a href="#" class="nav-link">Travel Plan</a></li>
+            <li><a href="#" class="nav-link">Inspiration</a></li>
+          </ul>
+        </nav>
+
+        <div class="hidden md:block">
+          <a href="#" class="btn-primary px-8">Sign in</a>
+        </div>
+
+        <div class="md:hidden">
+          <button id="menu-toggle" class="text-[#042F1C] cursor-pointer focus:outline-none">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="size-8">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+            </svg>
+          </button>
+        </div>
+
+      </div>
+    </header>
+
+    <!-- banner -->
+    <section class="relative w-full bg-white overflow-hidden py-16 md:py-24 lg:py-32">
+      <img src="/BEYOND BORDERS IMG/map.png" alt="" class="hero-map">
+      <div class="page-container relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-8 items-center">
+        
+        <div class="max-w-150">
+          <h1>
+            Uncover the <br> World's 
+            <span class="text-[#5F8066] relative inline-block">
+              Hidden
+              <img src="/BEYOND BORDERS IMG/banner-line.png" alt="" class="absolute -bottom-4 md:-bottom-6 left-0 w-[130%] md:w-[150%] max-w-full h-auto pointer-events-none">
+            </span> <br>
+            Wonders
+          </h1>
+          
+          <p class="mt-10 text-gray-700 text-[15px] leading-relaxed max-w-125">
+            Find the unique moments and hidden gems that ignite unforgettable experiences. From rare encounters to remarkable destinations, we help you uncover the spark that turns every trip into a cherished story.
+          </p>
+
+          <div class="mt-12 flex items-center gap-6">
+            <a href="#" class="btn-primary">Plan your trip</a>
+            <img src="/BEYOND BORDERS IMG/airplane.png" alt="Flight Path" class="hidden sm:block w-40 md:w-56 h-auto object-contain -translate-y-1">
+          </div>
+        </div>
+
+        <div class="w-full flex justify-end">
+          <div class="flex gap-4 md:gap-5 items-stretch w-full max-w-[620px]">
+            <div class="w-1/2 translate-y-12 md:translate-y-16">
+              <img src="/BEYOND BORDERS IMG/banner1.png" alt="Coastal town" class="w-full h-[450px] md:h-[580px] object-cover rounded-[2.5rem] shadow-xl">
+            </div>
+            <div class="w-1/2 flex flex-col gap-4 md:gap-5">
+              <img src="/BEYOND BORDERS IMG/banner2.png" alt="Venice canals" class="w-full h-[215px] md:h-[280px] object-cover rounded-[2.5rem] shadow-xl">
+              <img src="/BEYOND BORDERS IMG/banner3.png" alt="Tourist taking photo" class="w-full h-[215px] md:h-[280px] object-cover rounded-[2.5rem] shadow-xl">
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- destinations -->
+    <section class="section-dark">
+      <div class="page-container">
+        
+        <h2 class="text-white mb-10">Top Destinations</h2>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 md:gap-6">
+            
+            <div class="destination-card">
+              <img src="/BEYOND BORDERS IMG/destination-1.jpg" alt="Golden Bridge" class="destination-card-img">
+              <div class="destination-card-overlay"></div>
+              <div class="destination-card-content">
+                <h3 class="text-white font-bold text-lg leading-tight">Golden Bridge, Bà Nà Hills</h3>
+                <p class="text-gray-300 text-[13px] mt-1">Vietnam</p>
+              </div>
+            </div>
+
+            <div class="destination-card">
+              <img src="/BEYOND BORDERS IMG/destination-2.jpg" alt="Hot Air Balloon Cappadocia" class="destination-card-img">
+              <div class="destination-card-overlay"></div>
+              <div class="destination-card-content">
+                <h3 class="text-white font-bold text-lg leading-tight">Hot Air Balloon Cappadocia</h3>
+                <p class="text-gray-300 text-[13px] mt-1">Turkey</p>
+              </div>
+            </div>
+
+            <div class="destination-card">
+              <img src="/BEYOND BORDERS IMG/destination-3.jpg" alt="Dubrovnik" class="destination-card-img">
+              <div class="destination-card-overlay"></div>
+              <div class="destination-card-content">
+                <h3 class="text-white font-bold text-lg leading-tight">Dubrovnik</h3>
+                <p class="text-gray-300 text-[13px] mt-1">Croatia</p>
+              </div>
+            </div>
+
+            <div class="destination-card">
+              <img src="/BEYOND BORDERS IMG/destination-4.jpg" alt="Sydney Harbour Bridge" class="destination-card-img">
+              <div class="destination-card-overlay"></div>
+              <div class="destination-card-content">
+                <h3 class="text-white font-bold text-lg leading-tight">Sydney Harbour Bridge</h3>
+                <p class="text-gray-300 text-[13px] mt-1">Australia</p>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="flex flex-col justify-center text-[#E5E7EB] text-[14px] leading-relaxed space-y-6 lg:pl-4">
+            <p>
+              Some of the world's most awe-inspiring destinations combine breathtaking natural beauty with remarkable architecture and rich history. One such place is the <strong class="text-white">Golden Bridge</strong> in Bà Nà Hills, Vietnam. This spectacular bridge, held up by enormous stone hands, creates a surreal scene against the backdrop of mist-covered mountains and lush forests. It has quickly become a must-see for travelers seeking a mix of modern design and natural wonder. A short trip from this iconic bridge, the Bà Nà Hills area also offers stunning panoramic views and the world's longest cable car ride, adding to the overall experience of this remarkable location.
+            </p>
+            <p>
+              <strong class="text-white">Dubrovnik</strong>, Croatia, also stands out as a top destination, with its ancient city walls and vibrant old town. Known as the "Pearl of the Adriatic," Dubrovnik offers a step back in time, with cobblestone streets, centuries-old fortresses, and medieval architecture that have earned it UNESCO World Heritage status. The view from the city walls is nothing short of spectacular, providing a sweeping panorama of the turquoise sea and terracotta rooftops. Dubrovnik's charming atmosphere, coupled with its cultural and historical significance, makes it an ideal destination for history buffs and wanderers alike.
+            </p>
+            <p>
+              For those seeking adventure and scenic thrills, the <strong class="text-white">Sydney Harbour Bridge</strong> in Australia offers an exhilarating climb that rewards you with sweeping views of Sydney's iconic skyline, including the Opera House and the harbor. The climb provides a unique perspective of the city and its stunning waterfront. Meanwhile, in <strong class="text-white">Cappadocia</strong>, Turkey, visitors can experience one of the most surreal landscapes on Earth. Taking a <strong class="text-white">hot air balloon ride</strong> at sunrise over the fairy chimneys and rock formations of Cappadocia offers a magical aerial view that's truly one of a kind. Whether you're looking for architectural marvels, historical landmarks, or unforgettable natural landscapes, these destinations promise experiences that will captivate and inspire.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- stories -->
+    <section class="section-light">
+      <div class="page-container">
+        
+        <h2 class="text-[#042F1C] mb-12">Latest Stories</h2>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16">
+          
+          <div class="story-featured">
+            <img src="/BEYOND BORDERS IMG/stories.jpg" alt="LA Food and Drink" class="story-featured-img">
+            <h3 class="text-2xl md:text-[28px] font-bold text-[#042F1C] leading-snug mb-3 group-hover:text-[#5F8066] transition-colors">
+              Los Angeles food & drink guide: 10 things to try in Los Angeles, California
+            </h3>
+            <p class="text-sm text-gray-500 font-medium mb-3">Aug 19, 2024 • 4min read</p>
+            <p class="text-[15px] text-gray-600 leading-relaxed pr-4">
+              It seems that in California, almost any problem can be solved with a combination of avocados, yoga, and dogs: After all, food, health, and...
+            </p>
+          </div>
+
+          <div class="flex flex-col justify-between gap-8">
+            
+            <div class="story-list-item">
+              <img src="/BEYOND BORDERS IMG/stories-1.png" alt="London Markets" class="story-list-img">
+              <div class="flex flex-col">
+                <span class="story-tag">Shopping</span>
+                <h4 class="story-title">15 South London Markets You'll Love: Best Markets in South London</h4>
+                <span class="text-[13px] text-gray-500 font-medium mt-1">Aug 15, 2024 • 6 min read</span>
+              </div>
+            </div>
+
+            <div class="story-list-item">
+              <img src="/BEYOND BORDERS IMG/stories-2.png" alt="Incredible Hotels" class="story-list-img">
+              <div class="flex flex-col">
+                <span class="story-tag">Hotels</span>
+                <h4 class="story-title">10 incredible hotels around the world you can book with points in 2024</h4>
+                <span class="text-[13px] text-gray-500 font-medium mt-1">Aug 10, 2024 • 5 min read</span>
+              </div>
+            </div>
+
+            <div class="story-list-item">
+              <img src="/BEYOND BORDERS IMG/stories-3.jpg" alt="Visiting Chicago" class="story-list-img">
+              <div class="flex flex-col">
+                <span class="story-tag">Travel Budget</span>
+                <h4 class="story-title">Visiting Chicago on a Budget: Affordable Eats and Attraction Deals</h4>
+                <span class="text-[13px] text-gray-500 font-medium mt-1">Aug 02, 2024 • 8 min read</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- highlights -->
+    <section class="section-dark">
+      <div class="page-container">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+
+          <div class="flex flex-col">
+            <h2 class="text-white mb-10 md:mb-14">Beyond Borders Highlights</h2>
+
+            <div class="flex items-center gap-5 mb-8">
+              <div class="w-16 h-16 md:w-20 md:h-20 rounded-full bg-gray-400 overflow-hidden shadow-md">
+                 <img src="/BEYOND BORDERS IMG/banner3.png" alt="Sellah Belle" class="w-full h-full object-cover">
+              </div>
+              <div>
+                <h4 class="text-xl md:text-2xl font-bold text-white">Sellah Belle</h4>
+                <p class="text-sm md:text-[15px] text-gray-300 mt-1 font-medium">Dolores, Quezon</p>
+              </div>
+            </div>
+
+            <h3 class="text-2xl md:text-[26px] font-bold text-white leading-snug mb-4">
+              An Unforgettable Journey Through Turkey
+            </h3>
+            <p class="text-[14px] md:text-[15px] text-[#E5E7EB] leading-relaxed pr-0 md:pr-10">
+              Thanks to Beyond Borders, my trip to Turkey was truly magical. Their expert guides and insider tips led me to hidden gems and must-see spots I would have missed otherwise. The suggested itinerary made exploring Istanbul's vibrant streets and Cappadocia's stunning landscapes effortless. I'm already looking forward to my next adventure with Beyond Borders!
+            </p>
+          </div>
+
+          <div class="flex items-center justify-start lg:justify-end gap-3 md:gap-5 h-[350px] md:h-[480px] mt-8 lg:mt-0">
+            <div class="w-[45%] md:w-[60%] h-full">
+              <img src="/BEYOND BORDERS IMG/highlight1.png" alt="Blue Mosque" class="w-full h-full object-cover rounded-[1.5rem] shadow-lg">
+            </div>
+            <div class="w-[30%] md:w-[22%] h-full">
+              <img src="/BEYOND BORDERS IMG/highlight2.png" alt="Istanbul at night" class="w-full h-full object-cover rounded-[1.5rem] shadow-lg">
+            </div>
+            <div class="w-[30%] md:w-[22%] h-full">
+              <img src="/BEYOND BORDERS IMG/highlight3.png" alt="Hot air balloons" class="w-full h-full object-cover rounded-[1.5rem] shadow-lg">
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- cta -->
+    <section class="relative w-full py-20 md:py-28 bg-cover bg-center bg-no-repeat" style="background-image: url('/BEYOND BORDERS IMG/cta-img.png');">
+      
+      <div class="absolute inset-0 bg-black/20 z-0"></div>
+
+      <div class="page-container relative z-10 text-center max-w-[900px]">
+        
+        <h2 class="text-white mb-8 md:mb-10 drop-shadow-md">
+          Get Travel Inspiration Straight to Your Inbox
+        </h2>
+
+        <form class="flex flex-col sm:flex-row justify-center items-center gap-3 md:gap-4 max-w-[650px] mx-auto mb-6">
+          <input 
+            type="email" 
+            placeholder="Email Address" 
+            class="w-full sm:flex-1 px-6 py-3.5 rounded-lg bg-white text-black placeholder:text-black placeholder:font-bold focus:outline-none focus:ring-4 focus:ring-[#042F1C]/50 shadow-lg"
+            required
+          >
+          <button type="submit" class="btn-primary w-full sm:w-auto px-10 shadow-lg border-none">Subscribe</button>
+        </form>
+
+        <p class="text-[13px] md:text-[14px] text-white drop-shadow-md">
+          Subscribe to our newsletters and exclusive promotions. Read our <a href="#" class="underline hover:text-gray-200 transition-colors">Privacy Policy.</a>
+        </p>
+
+      </div>
+    </section>
+
+    <!-- footer -->
+    <footer class="w-full bg-[#042F1C] py-8">
+      <div class="page-container text-center md:text-left">
+        <p class="text-gray-300 text-[13px] md:text-[14px]">
+          Copyright &copy; 2025 Beyond Borders. All rights reserved.
+        </p>
+      </div>
+    </footer>
+
+    <script src="/js/toggle-menu.js"></script>
+
+    </body>
+</html>
